@@ -16,6 +16,8 @@ except ImportError:
     import tomli as tomllib  # type: ignore[import-not-found,no-redef]
 
 
+import utils.transport
+import utils.session
 def _validate_data_dir(data_dir: Path) -> Path:
     """Validate and canonicalize data directory path.
 
